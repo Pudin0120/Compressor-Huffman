@@ -1,0 +1,15 @@
+Este es un archivo de ejemplo para probar la aplicación Huffman Compressor PRO.
+
+Contiene texto variado con diferentes caracteres para demostrar cómo el algoritmo de Huffman 
+genera códigos óptimos basados en las frecuencias de los caracteres.
+
+Este párrafo tiene varias letras que se repiten con diferentes frecuencias:
+- La letra 'a' aparece múltiples veces
+- La letra 'e' también es frecuente
+- Algunas letras raras como 'z' o 'q' aparecen solo una vez
+
+El algoritmo analizará estas frecuencias y asignará códigos más cortos a los caracteres 
+más frecuentes, logrando así una compresión eficiente.
+
+Puedes reemplazar el contenido de este archivo con el texto que desees comprimir.
+¡Intenta comprimir archivos de diferentes tamaños y observa los resultados!

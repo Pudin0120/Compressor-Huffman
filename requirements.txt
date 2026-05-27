@@ -1,0 +1,16 @@
+"""
+Huffman Compressor PRO - Requirements
+
+Dependencias de la aplicación.
+
+Versión de Python: 3.8 o superior
+Sistema Operativo: Windows, macOS, Linux
+"""
+
+# Tkinter viene incluido con Python en Windows
+# No requiere instalación adicional en la mayoría de casos
+
+# Si necesita instalar Tkinter manualmente (Linux):
+# Ubuntu/Debian: sudo apt-get install python3-tk
+# Fedora: sudo dnf install python3-tkinter
+# Arch: sudo pacman -S tk
